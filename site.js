@@ -10,7 +10,7 @@
     // “latest” bağlantıları her zaman son yayımlanan sürümü indirir; yeni sürümde yalnızca “surum” güncellenir.
     indirmeBaglantisi: 'https://github.com/muhammedtalhacalis/prettymail/releases/latest/download/PrettyMail-Kurulum.exe',
     tasinabilirBaglantisi: 'https://github.com/muhammedtalhacalis/prettymail/releases/latest/download/PrettyMail-Tasinabilir.exe', // kurmadan çalışan sürüm
-    surum: '0.1.4',         // indirme düğmesinin altında gösterilir
+    surum: '0.1.5',         // indirme düğmesinin altında gösterilir
     iletisimEpostasi: '',   // ör. 'merhaba@alanadiniz.com'
     githubAdresi: ''        // ör. 'https://github.com/kullanici/prettymail'
   };
